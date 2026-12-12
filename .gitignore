@@ -4,6 +4,10 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/forecast-review/
+/forecast-review/*
+!/forecast-review/README.md
+!/forecast-review/forecast-review.xlsx
 !/case-studies.md
 !/github-contributions.md
 !/x402-work.md
