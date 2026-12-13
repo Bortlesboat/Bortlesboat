@@ -18,6 +18,14 @@ In my sample SaaS budget, revenue hit plan and marketing spend came in 40% below
 - **[ffn](https://github.com/pmorissette/ffn/pull/299)** · Fixed a bug where a gap in one investment’s price history changed the performance statistics of another.
 - **[Anthropic’s Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python/pull/642)** · Fixed a shutdown race that could lose the last message in a session.
 
+## Bitcoin tools I maintain
+
+I maintain [bitcoin-mcp](https://github.com/Bortlesboat/bitcoin-mcp) and [bitcoin-api](https://github.com/Bortlesboat/bitcoin-api). The first connects AI clients to Bitcoin data. The second is a fee and mempool API you can host yourself.
+
+When I upgraded both projects to MCP SDK 2, I checked them on Python 3.10 through 3.12. The [MCP integration tests](https://github.com/Bortlesboat/bitcoin-mcp/actions/runs/38087588041) exercised five tools against Bitcoin Core and Knots. The [API checks](https://github.com/Bortlesboat/bitcoin-api/actions/runs/38087581713) ran a dependency audit and the test suite on each Python version.
+
+Report security issues privately through the [bitcoin-mcp policy](https://github.com/Bortlesboat/bitcoin-mcp/blob/main/SECURITY.md) or the [bitcoin-api policy](https://github.com/Bortlesboat/bitcoin-api/blob/master/SECURITY.md).
+
 ## Other projects
 
 I built [Agent Payment Ledger](https://github.com/Bortlesboat/x402-insights) to trace approvals, retries and payments in automated workflows, and [qlib-options](https://github.com/Bortlesboat/qlib-options) to collect daily options data for research.
