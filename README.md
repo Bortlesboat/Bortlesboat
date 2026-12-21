@@ -12,11 +12,20 @@ In my sample SaaS budget, revenue hit plan and marketing spend came in 40% below
 
 [Read the forecast memo and try the Excel model](forecast-review/README.md). I built [Finance File Triage](https://bortlesboat.github.io/variance-memo/) to flag variances and trace them to the original spreadsheet rows. Select **Load demo sample** to follow along.
 
-## My SQL and Python contributions
+## Do Anthropic’s Economic Index figures tie to the data?
 
+I recomputed 25 figures from the December 2026 release, and all 25 tie. The income chart took two details the release leaves out: which GDP figures it uses and which countries it includes.
+
+[Read the tie-out](https://github.com/Bortlesboat/economic-index-tieout).
+
+## Code I’ve contributed
+
+- **[Anthropic’s Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python/pull/642)** · Fixed a shutdown race that could lose the last message in a session.
+- **[OpenAI’s Python SDK](https://github.com/openai/openai-python/pull/2993)** · Made a response-format helper public, so people no longer import it from a private module.
+- **[n8n’s QuickBooks node](https://github.com/n8n-io/n8n/pull/40724)** · Fixed filtered requests that could drop matching records when returning all results.
+- **[Google’s BigQuery client for Go](https://github.com/googleapis/google-cloud-go/pull/21155)** · Decoded NUMERIC values about three times faster in its benchmark by skipping a round trip through text.
 - **[Fivetran’s Stripe models](https://github.com/fivetran/dbt_stripe/pull/163)** · Fixed a SQL calculation that dropped fractional invoice prices. A line totaling 21 across five units now gives a unit price of 4.2 instead of 4.
 - **[ffn](https://github.com/pmorissette/ffn/pull/299)** · Fixed a bug where a gap in one investment’s price history changed the performance statistics of another.
-- **[Anthropic’s Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python/pull/642)** · Fixed a shutdown race that could lose the last message in a session.
 
 ## Bitcoin tools I maintain
 

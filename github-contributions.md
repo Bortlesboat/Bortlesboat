@@ -1,18 +1,17 @@
 # Selected GitHub Contributions
 
-Updated: 2026-11-03
+Updated: 2026-12-21
 
 This is a curated contribution record, not a full activity dump. It supports a specific career story: senior finance analyst moving toward tech FP&A leadership and AI workflow automation. It leads with who the work served, then groups recognizable merged work and public artifacts by domain.
 
 ## Verified Contribution Pattern
 
-**318 authored, merged PRs in 226 external public repositories**, verified November 3, 2026. There are repeat merges in 44 repositories. **168 PRs merged since July 1.** My own repositories and open/unmerged PRs are excluded from these totals.
+**400 authored, merged PRs in 287 external public repositories**, verified December 21, 2026. There are repeat merges in 55 repositories. **250 PRs merged since July 1.** My own repositories and open/unmerged PRs are excluded from these totals.
 
-The record shows merged work in nine consecutive months, March through November 2026. November is partial. The earlier zero months are included below so the full measurement window is visible.
+The record shows merged work in ten consecutive months, March through December 2026. December is partial. The earlier zero months are included below so the full measurement window is visible.
 
 | Merge month | Merged PRs |
 | --- | ---: |
-| 2025-11 | 0 |
 | 2025-12 | 0 |
 | 2026-01 | 0 |
 | 2026-02 | 0 |
@@ -24,12 +23,13 @@ The record shows merged work in nine consecutive months, March through November 
 | 2026-08 | 17 |
 | 2026-09 | 29 |
 | 2026-10 | 76 |
-| 2026-11 | 6 |
+| 2026-11 | 62 |
+| 2026-12 | 26 |
 
-The first and last months cover only the dates inside the November 3, 2025–November 3, 2026 window. [Full dated JSON snapshot](oss-contributions.json) contains each PR URL, title, repository, and merge timestamp. [GitHub search](https://github.com/search?q=author%3ABortlesboat%20is%3Apr%20is%3Amerged%20is%3Apublic%20-user%3ABortlesboat%20merged%3A2025-11-03..2026-11-03&type=pullrequests) reproduces the scope; totals can change if GitHub visibility changes later.
+The first and last months cover only the dates inside the December 21, 2025–December 21, 2026 window. [Full dated JSON snapshot](oss-contributions.json) contains each PR URL, title, repository, and merge timestamp. [GitHub search](https://github.com/search?q=author%3ABortlesboat%20is%3Apr%20is%3Amerged%20is%3Apublic%20-user%3ABortlesboat%20merged%3A2025-12-21..2026-12-21&type=pullrequests) reproduces the scope; totals can change if GitHub visibility changes later.
 
 ```text
-author:Bortlesboat is:pr is:merged is:public -user:Bortlesboat merged:2025-11-03..2026-11-03
+author:Bortlesboat is:pr is:merged is:public -user:Bortlesboat merged:2025-12-21..2026-12-21
 ```
 
 To refresh, run `node scripts/fetch-stats.cjs` in [the portfolio repository](https://github.com/Bortlesboat/Bortlesboat.github.io). It paginates GitHub search, rejects incomplete results, and counts by `pull_request.merged_at`. A failed refresh preserves the previous snapshot and exits with an error. This dated profile snapshot is updated separately after review.
@@ -38,6 +38,10 @@ To refresh, run `node scripts/fetch-stats.cjs` in [the portfolio repository](htt
 
 | Merged | Work | Contribution |
 | --- | --- | --- |
+| 2026-12-21 | [n8n #40724](https://github.com/n8n-io/n8n/pull/40724) | Keep every matching QuickBooks record when a filtered request returns all results. |
+| 2026-12-17 | [Google Cloud Go #21155](https://github.com/googleapis/google-cloud-go/pull/21155) | Decode BigQuery decimals without converting them to text and back. |
+| 2026-09-24 | [Ghidra #9642](https://github.com/NationalSecurityAgency/ghidra/pull/9642) | Stop debugger inspection of script globals from running Java getters. |
+| 2026-09-10 | [go-github #4436](https://github.com/google/go-github/pull/4436) | Add typed support for GitHub’s stacked pull request endpoints. |
 | 2026-03-19 | [Claude Agent SDK #642](https://github.com/anthropics/claude-agent-sdk-python/pull/642) | Wait for the CLI to exit before SIGTERM so the last assistant message isn't lost. |
 | 2026-10-02 | [OpenAI Python SDK #2993](https://github.com/openai/openai-python/pull/2993) | Expose a response-format helper through the public API. |
 | 2026-10-02 | [Supabase Python #1624](https://github.com/supabase/supabase-py/pull/1624) | Preserve negation in PostgREST text-search filters. |

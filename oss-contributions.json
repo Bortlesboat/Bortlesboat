@@ -2,17 +2,16 @@
   "username": "Bortlesboat",
   "scope": "Authored, merged pull requests in public repositories outside Bortlesboat, by merge date",
   "window": {
-    "start": "2025-11-03",
-    "end": "2026-11-03"
+    "start": "2025-12-21",
+    "end": "2026-12-21"
   },
-  "query": "author:Bortlesboat is:pr is:merged is:public -user:Bortlesboat merged:2025-11-03..2026-11-03",
-  "source_url": "https://github.com/search?q=author%3ABortlesboat%20is%3Apr%20is%3Amerged%20is%3Apublic%20-user%3ABortlesboat%20merged%3A2025-11-03..2026-11-03&type=pullrequests",
-  "fetched_at": "2026-11-03T18:56:40.345Z",
-  "merged_prs": 318,
-  "repos_contributed_to": 226,
-  "repeat_repositories": 44,
+  "query": "author:Bortlesboat is:pr is:merged is:public -user:Bortlesboat merged:2025-12-21..2026-12-21",
+  "source_url": "https://github.com/search?q=author%3ABortlesboat%20is%3Apr%20is%3Amerged%20is%3Apublic%20-user%3ABortlesboat%20merged%3A2025-12-21..2026-12-21&type=pullrequests",
+  "fetched_at": "2026-12-21T21:35:45.197Z",
+  "merged_prs": 400,
+  "repos_contributed_to": 287,
+  "repeat_repositories": 55,
   "monthly": {
-    "2025-11": 0,
     "2025-12": 0,
     "2026-01": 0,
     "2026-02": 0,
@@ -24,7 +23,8 @@
     "2026-08": 17,
     "2026-09": 29,
     "2026-10": 76,
-    "2026-11": 6
+    "2026-11": 62,
+    "2026-12": 26
   },
   "items": [
     {
@@ -269,8 +269,8 @@
     },
     {
       "title": "fix: allow claude-agent-sdk installation on Linux/Docker",
-      "url": "https://github.com/vectorize-io/hindsight/pull/644",
-      "repo": "vectorize-io/hindsight",
+      "url": "https://github.com/hindsightai/hindsight/pull/644",
+      "repo": "hindsightai/hindsight",
       "merged_at": "2026-03-21T19:23:38Z"
     },
     {
@@ -479,8 +479,8 @@
     },
     {
       "title": "fix: normalize timeframe input casing (1d/1w/1m)",
-      "url": "https://github.com/atilaahmettaner/tradingview-mcp/pull/17",
-      "repo": "atilaahmettaner/tradingview-mcp",
+      "url": "https://github.com/atilaahmettaner/tradingmcp/pull/17",
+      "repo": "atilaahmettaner/tradingmcp",
       "merged_at": "2026-04-10T17:42:33Z"
     },
     {
@@ -527,8 +527,8 @@
     },
     {
       "title": "Fix sourcehunt path normalization on Windows",
-      "url": "https://github.com/Lazarus-AI/clearwing/pull/18",
-      "repo": "Lazarus-AI/clearwing",
+      "url": "https://github.com/Lazarus-ai-OSS/clearwing/pull/18",
+      "repo": "Lazarus-ai-OSS/clearwing",
       "merged_at": "2026-04-20T04:54:31Z"
     },
     {
@@ -953,14 +953,14 @@
     },
     {
       "title": "feat(msg): add JSON inbox and history output",
-      "url": "https://github.com/h5i-dev/h5i/pull/327",
-      "repo": "h5i-dev/h5i",
+      "url": "https://github.com/nocompiler-dev/h5i/pull/327",
+      "repo": "nocompiler-dev/h5i",
       "merged_at": "2026-07-12T22:01:26Z"
     },
     {
       "title": "feat(msg): warn about unknown recipients",
-      "url": "https://github.com/h5i-dev/h5i/pull/328",
-      "repo": "h5i-dev/h5i",
+      "url": "https://github.com/nocompiler-dev/h5i/pull/328",
+      "repo": "nocompiler-dev/h5i",
       "merged_at": "2026-07-12T22:02:48Z"
     },
     {
@@ -995,14 +995,14 @@
     },
     {
       "title": "feat(env): add limit to event log",
-      "url": "https://github.com/h5i-dev/h5i/pull/331",
-      "repo": "h5i-dev/h5i",
+      "url": "https://github.com/nocompiler-dev/h5i/pull/331",
+      "repo": "nocompiler-dev/h5i",
       "merged_at": "2026-07-13T04:31:40Z"
     },
     {
       "title": "feat(log): add JSON output",
-      "url": "https://github.com/h5i-dev/h5i/pull/332",
-      "repo": "h5i-dev/h5i",
+      "url": "https://github.com/nocompiler-dev/h5i/pull/332",
+      "repo": "nocompiler-dev/h5i",
       "merged_at": "2026-07-13T04:32:07Z"
     },
     {
@@ -1259,8 +1259,8 @@
     },
     {
       "title": "fix(windows): make install.ps1 PowerShell 5.1 friendly",
-      "url": "https://github.com/Egonex-AI/Understand-Anything/pull/185",
-      "repo": "Egonex-AI/Understand-Anything",
+      "url": "https://github.com/KnowifyLab/Understand-Anything/pull/185",
+      "repo": "KnowifyLab/Understand-Anything",
       "merged_at": "2026-08-26T06:37:11Z"
     },
     {
@@ -1451,8 +1451,8 @@
     },
     {
       "title": "Return numeric flags from spell-targeting predicates",
-      "url": "https://github.com/samwhosung/benilla/pull/764",
-      "repo": "samwhosung/benilla",
+      "url": "https://github.com/benilla-dev/benilla/pull/764",
+      "repo": "benilla-dev/benilla",
       "merged_at": "2026-10-02T06:45:17Z"
     },
     {
@@ -1577,8 +1577,8 @@
     },
     {
       "title": "fix(web): observe responses before the first navigation",
-      "url": "https://github.com/tester-army/e2e/pull/1022",
-      "repo": "tester-army/e2e",
+      "url": "https://github.com/e2e-inc/e2e/pull/1022",
+      "repo": "e2e-inc/e2e",
       "merged_at": "2026-10-16T16:42:23Z"
     },
     {
@@ -1751,8 +1751,8 @@
     },
     {
       "title": "fix: keep every answer when a model task asks again",
-      "url": "https://github.com/CopilotKit/openmuse/pull/191",
-      "repo": "CopilotKit/openmuse",
+      "url": "https://github.com/CopilotKit/openfuse/pull/191",
+      "repo": "CopilotKit/openfuse",
       "merged_at": "2026-10-26T05:34:29Z"
     },
     {
@@ -1934,6 +1934,498 @@
       "url": "https://github.com/tigerless-labs/autoharness/pull/267",
       "repo": "tigerless-labs/autoharness",
       "merged_at": "2026-11-02T12:29:26Z"
+    },
+    {
+      "title": "[WTForms] Accept lazy strings for labels, descriptions and messages",
+      "url": "https://github.com/python/typeshed/pull/16507",
+      "repo": "python/typeshed",
+      "merged_at": "2026-11-03T19:37:00Z"
+    },
+    {
+      "title": "feat: add a PostgreSQL entry, postgres-tables",
+      "url": "https://github.com/farseerdev/FPABench/pull/42",
+      "repo": "farseerdev/FPABench",
+      "merged_at": "2026-11-03T22:02:47Z"
+    },
+    {
+      "title": "fix(codec): reject densified blocks with mismatched row counts",
+      "url": "https://github.com/headroomlabs-ai/headroom/pull/4271",
+      "repo": "headroomlabs-ai/headroom",
+      "merged_at": "2026-11-04T01:28:06Z"
+    },
+    {
+      "title": "Fix EDATE() month-end clamping and fractional months",
+      "url": "https://github.com/dgorissen/pycel/pull/172",
+      "repo": "dgorissen/pycel",
+      "merged_at": "2026-11-04T04:55:30Z"
+    },
+    {
+      "title": "Don't evaluate descriptors or import __main__.py during docstring collection",
+      "url": "https://github.com/modal-labs/pytest-markdown-docs/pull/79",
+      "repo": "modal-labs/pytest-markdown-docs",
+      "merged_at": "2026-11-04T20:09:02Z"
+    },
+    {
+      "title": "fix(sloplint): lint a dot folder named on the command line",
+      "url": "https://github.com/Nutlope/hallmark/pull/121",
+      "repo": "Nutlope/hallmark",
+      "merged_at": "2026-11-05T13:16:00Z"
+    },
+    {
+      "title": "fix(pi-dag): stop creating storage directories at the filesystem root",
+      "url": "https://github.com/JetBrains/thinkrail/pull/1167",
+      "repo": "JetBrains/thinkrail",
+      "merged_at": "2026-11-05T13:27:10Z"
+    },
+    {
+      "title": "fix(extensions): keep git warnings from failing initialize-repo.ps1 on Windows PowerShell 5.1",
+      "url": "https://github.com/github/spec-kit/pull/5252",
+      "repo": "github/spec-kit",
+      "merged_at": "2026-11-05T15:33:14Z"
+    },
+    {
+      "title": "FIX: Coupon dates for maturities on the 29th or 30th",
+      "url": "https://github.com/ironcalc/IronCalc/pull/1682",
+      "repo": "ironcalc/IronCalc",
+      "merged_at": "2026-11-05T16:20:21Z"
+    },
+    {
+      "title": "fix(cli): print session and notebook JSON without Rich markup or wrapping",
+      "url": "https://github.com/HKUDS/DeepTutor/pull/2460",
+      "repo": "HKUDS/DeepTutor",
+      "merged_at": "2026-11-05T19:03:06Z"
+    },
+    {
+      "title": "fix(dump): --file extension is ignored when --type is not set",
+      "url": "https://github.com/go-gitea/gitea/pull/40235",
+      "repo": "go-gitea/gitea",
+      "merged_at": "2026-11-05T19:25:15Z"
+    },
+    {
+      "title": "fix(cli): show help when --help follows a verb instead of running it",
+      "url": "https://github.com/thedotmack/claude-mem/pull/5394",
+      "repo": "thedotmack/claude-mem",
+      "merged_at": "2026-11-05T23:49:23Z"
+    },
+    {
+      "title": "Fix NPV() to return #DIV/0! for a rate of -1",
+      "url": "https://github.com/dgorissen/pycel/pull/173",
+      "repo": "dgorissen/pycel",
+      "merged_at": "2026-11-06T02:22:13Z"
+    },
+    {
+      "title": "fix(doctor): keep the report when stdout cannot encode it",
+      "url": "https://github.com/The-PR-Agent/pr-agent/pull/4714",
+      "repo": "The-PR-Agent/pr-agent",
+      "merged_at": "2026-11-06T13:42:44Z"
+    },
+    {
+      "title": "fix final rate calculation for the Central Bank of the Republic of Uzbekistan",
+      "url": "https://github.com/mayswind/ezbookkeeping/pull/752",
+      "repo": "mayswind/ezbookkeeping",
+      "merged_at": "2026-11-06T16:31:56Z"
+    },
+    {
+      "title": "fix(completion): filter PowerShell completions by prefix",
+      "url": "https://github.com/max-sixty/worktrunk/pull/4721",
+      "repo": "max-sixty/worktrunk",
+      "merged_at": "2026-11-06T17:25:05Z"
+    },
+    {
+      "title": "fix(graph): honor and preserve extension filters",
+      "url": "https://github.com/trailhq/Trail-Code/pull/610",
+      "repo": "trailhq/Trail-Code",
+      "merged_at": "2026-11-07T19:07:23Z"
+    },
+    {
+      "title": "Fix missing semicolon when sourcing non-executable init scripts",
+      "url": "https://github.com/gvenzl/oci-oracle-free/pull/138",
+      "repo": "gvenzl/oci-oracle-free",
+      "merged_at": "2026-11-08T01:27:57Z"
+    },
+    {
+      "title": "fix(debugger): debug Python with python, not python3, on Windows",
+      "url": "https://github.com/l0ng-ai/openidea/pull/2159",
+      "repo": "l0ng-ai/openidea",
+      "merged_at": "2026-11-08T14:57:59Z"
+    },
+    {
+      "title": "loopguard: count an edit named by a Windows path by its basename",
+      "url": "https://github.com/microsoft/TokenEconomizer/pull/165",
+      "repo": "microsoft/TokenEconomizer",
+      "merged_at": "2026-11-08T16:49:09Z"
+    },
+    {
+      "title": "fix(windows): npm 装的 Claude Code 能启动（.cmd 包装指向 .exe）",
+      "url": "https://github.com/KKKKhazix/agent-autoloop/pull/198",
+      "repo": "KKKKhazix/agent-autoloop",
+      "merged_at": "2026-11-08T19:09:30Z"
+    },
+    {
+      "title": "horizon-relay: the bridge slot test closes the host's end, so it passes on Windows",
+      "url": "https://github.com/horizon-rust/horizon/pull/12629",
+      "repo": "horizon-rust/horizon",
+      "merged_at": "2026-11-08T20:45:56Z"
+    },
+    {
+      "title": "Install updates on Windows to a plain C:\\ path",
+      "url": "https://github.com/emanuele-em/kanzo/pull/43",
+      "repo": "emanuele-em/kanzo",
+      "merged_at": "2026-11-08T21:26:31Z"
+    },
+    {
+      "title": "feat(drive): create shortcuts through create_drive_file",
+      "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1345",
+      "repo": "taylorwilsdon/google_workspace_mcp",
+      "merged_at": "2026-11-08T22:01:48Z"
+    },
+    {
+      "title": "Windows: retry saving limits.json while it is being read",
+      "url": "https://github.com/net-merge/net-merge/pull/77",
+      "repo": "net-merge/net-merge",
+      "merged_at": "2026-11-09T08:32:41Z"
+    },
+    {
+      "title": "tests: the disable.ps1 suites run a real venv Python on Windows",
+      "url": "https://github.com/Gathin23/cleanyourtv/pull/3565",
+      "repo": "Gathin23/cleanyourtv",
+      "merged_at": "2026-11-09T14:49:52Z"
+    },
+    {
+      "title": "fix: RATE accepts Excel's guess argument and a zero guess",
+      "url": "https://github.com/ironcalc/IronCalc/pull/1695",
+      "repo": "ironcalc/IronCalc",
+      "merged_at": "2026-11-09T16:43:32Z"
+    },
+    {
+      "title": "fix: honor root. prefix when CheckNestedFields expands nested JSON",
+      "url": "https://github.com/honeycombio/refinery/pull/1907",
+      "repo": "honeycombio/refinery",
+      "merged_at": "2026-11-10T13:31:24Z"
+    },
+    {
+      "title": "fix(capture): print the img src with forward slashes on Windows",
+      "url": "https://github.com/Nutlope/hallmark/pull/142",
+      "repo": "Nutlope/hallmark",
+      "merged_at": "2026-11-10T18:01:11Z"
+    },
+    {
+      "title": "fix(website): generate CLI inventory on native Windows",
+      "url": "https://github.com/Mesh-LLM/mesh-llm/pull/2989",
+      "repo": "Mesh-LLM/mesh-llm",
+      "merged_at": "2026-11-12T03:39:48Z"
+    },
+    {
+      "title": "Add `WidgetTracker` restore tests",
+      "url": "https://github.com/jupyterlab/jupyterlab/pull/19246",
+      "repo": "jupyterlab/jupyterlab",
+      "merged_at": "2026-11-12T16:31:51Z"
+    },
+    {
+      "title": "fix: honor Telegram flood-control retry delays",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis/pull/2496",
+      "repo": "ZhuLinsen/daily_stock_analysis",
+      "merged_at": "2026-11-13T13:38:30Z"
+    },
+    {
+      "title": "fix(cli): keep --exclude globs verbatim on Windows",
+      "url": "https://github.com/NVIDIA/SkillSpector/pull/1027",
+      "repo": "NVIDIA/SkillSpector",
+      "merged_at": "2026-11-13T19:52:30Z"
+    },
+    {
+      "title": "Fix dead company links",
+      "url": "https://github.com/poteto/hiring-without-whiteboards/pull/1539",
+      "repo": "poteto/hiring-without-whiteboards",
+      "merged_at": "2026-11-14T18:08:59Z"
+    },
+    {
+      "title": "feat: 52/53-week fiscal years (freq=\"Y-SEP-SAT-LAST\")",
+      "url": "https://github.com/datayoga-io/tracemodel/pull/24",
+      "repo": "datayoga-io/tracemodel",
+      "merged_at": "2026-11-14T23:03:26Z"
+    },
+    {
+      "title": "sheet: the summary names the PNG by its real path, not ASCII-escaped",
+      "url": "https://github.com/Leonxlnx/earshot/pull/22",
+      "repo": "Leonxlnx/earshot",
+      "merged_at": "2026-11-14T23:25:49Z"
+    },
+    {
+      "title": "fix: avoid replaying buffered generation stages",
+      "url": "https://github.com/Anil-matcha/Open-Generative-AI/pull/346",
+      "repo": "Anil-matcha/Open-Generative-AI",
+      "merged_at": "2026-11-16T14:20:33Z"
+    },
+    {
+      "title": "Print the top of the stack first in submit output",
+      "url": "https://github.com/ezyang/ghstack/pull/369",
+      "repo": "ezyang/ghstack",
+      "merged_at": "2026-11-16T18:53:06Z"
+    },
+    {
+      "title": "fix(hooks): escape curly single quotes in desktop-notify PowerShell command",
+      "url": "https://github.com/affaan-m/ECC/pull/3848",
+      "repo": "affaan-m/ECC",
+      "merged_at": "2026-11-16T20:03:39Z"
+    },
+    {
+      "title": "fix(s3): store Windows-incompatible keys without filename collisions",
+      "url": "https://github.com/floci-io/floci/pull/7925",
+      "repo": "floci-io/floci",
+      "merged_at": "2026-11-17T04:21:46Z"
+    },
+    {
+      "title": "scan: read Epic manifests and Unity app.info as UTF-8",
+      "url": "https://github.com/rehan-remade/universal-modder/pull/495",
+      "repo": "rehan-remade/universal-modder",
+      "merged_at": "2026-11-19T02:10:04Z"
+    },
+    {
+      "title": "fix(cli): keep subfolders when writing a directory to --out",
+      "url": "https://github.com/addyosmani/critical/pull/633",
+      "repo": "addyosmani/critical",
+      "merged_at": "2026-11-24T21:35:57Z"
+    },
+    {
+      "title": "feat(NumberTheory/Primality): Miller's test given a character-witness bound",
+      "url": "https://github.com/cslib-community/cslib-frontier/pull/7077",
+      "repo": "cslib-community/cslib-frontier",
+      "merged_at": "2026-11-25T18:58:49Z"
+    },
+    {
+      "title": "feat(Polyhedra): simple polytopes, face graphs, polynomial Hirsch",
+      "url": "https://github.com/cslib-community/cslib-frontier/pull/9007",
+      "repo": "cslib-community/cslib-frontier",
+      "merged_at": "2026-11-28T02:48:39Z"
+    },
+    {
+      "title": "Update matrix multiplication exponent in SeniorAlgAnal/Matrix.rst",
+      "url": "https://github.com/OpenDSA/OpenDSA/pull/889",
+      "repo": "OpenDSA/OpenDSA",
+      "merged_at": "2026-11-28T06:28:26Z"
+    },
+    {
+      "title": "docs: nth_prime_bounds bounds do not depend on RH",
+      "url": "https://github.com/uutils/num-prime/pull/151",
+      "repo": "uutils/num-prime",
+      "merged_at": "2026-11-28T07:49:54Z"
+    },
+    {
+      "title": "Update matrix multiplication exponent note in 4.2-5",
+      "url": "https://github.com/Atekihcan/CLRS/pull/59",
+      "repo": "Atekihcan/CLRS",
+      "merged_at": "2026-11-28T08:07:00Z"
+    },
+    {
+      "title": "fix(python-sdk): remove OpenAI, Anthropic and Bedrock wrappers on uninstrument",
+      "url": "https://github.com/openlit/openlit/pull/1714",
+      "repo": "openlit/openlit",
+      "merged_at": "2026-11-28T13:58:11Z"
+    },
+    {
+      "title": "74a: claimed lower bound 1/sqrt(10) via Nagata's conjecture (OpenAI, Lean-formalized), asterisked",
+      "url": "https://github.com/teorth/optimizationproblems/pull/445",
+      "repo": "teorth/optimizationproblems",
+      "merged_at": "2026-11-29T01:01:35Z"
+    },
+    {
+      "title": "25a: claimed lower bound 4, symmetric Mahler conjecture (OpenAI, Lean-formalized), asterisked",
+      "url": "https://github.com/teorth/optimizationproblems/pull/446",
+      "repo": "teorth/optimizationproblems",
+      "merged_at": "2026-11-29T01:01:35Z"
+    },
+    {
+      "title": "67a: claimed lower bound 4, Brennan's conjecture (OpenAI, Lean-formalized), asterisked",
+      "url": "https://github.com/teorth/optimizationproblems/pull/447",
+      "repo": "teorth/optimizationproblems",
+      "merged_at": "2026-11-29T01:01:35Z"
+    },
+    {
+      "title": "34a: claimed upper bound 1, planar Falconer conjecture (OpenAI, Lean-formalized), asterisked",
+      "url": "https://github.com/teorth/optimizationproblems/pull/448",
+      "repo": "teorth/optimizationproblems",
+      "merged_at": "2026-11-29T01:01:35Z"
+    },
+    {
+      "title": "7a: claimed upper bound 2 (OpenAI, Lean-formalized), asterisked",
+      "url": "https://github.com/teorth/optimizationproblems/pull/444",
+      "repo": "teorth/optimizationproblems",
+      "merged_at": "2026-11-29T01:01:36Z"
+    },
+    {
+      "title": "fix(mcp): preserve empty command argument positions",
+      "url": "https://github.com/farion1231/cc-switch/pull/8561",
+      "repo": "farion1231/cc-switch",
+      "merged_at": "2026-11-29T09:23:17Z"
+    },
+    {
+      "title": "Set persistent trust policies and preserve auth audit records",
+      "url": "https://github.com/Mesh-LLM/mesh-llm/pull/2948",
+      "repo": "Mesh-LLM/mesh-llm",
+      "merged_at": "2026-11-29T11:32:30Z"
+    },
+    {
+      "title": "138, 371 -> `open (Lean)`",
+      "url": "https://github.com/teorth/erdosproblems/pull/564",
+      "repo": "teorth/erdosproblems",
+      "merged_at": "2026-11-29T15:35:03Z"
+    },
+    {
+      "title": "fix(math/simplex.md): 修正关于转轴规则最坏复杂度的表述",
+      "url": "https://github.com/OI-wiki/OI-wiki/pull/7169",
+      "repo": "OI-wiki/OI-wiki",
+      "merged_at": "2026-12-04T19:03:16Z"
+    },
+    {
+      "title": "Smale 9 and the Riemann hypothesis: record the 2026 claims",
+      "url": "https://github.com/tecunningham/ai-discovery-data/pull/49",
+      "repo": "tecunningham/ai-discovery-data",
+      "merged_at": "2026-12-05T14:19:14Z"
+    },
+    {
+      "title": "serve: fix double-counted page cache in the RAM bar",
+      "url": "https://github.com/jesdga95/basalt/pull/1703",
+      "repo": "jesdga95/basalt",
+      "merged_at": "2026-12-07T04:18:18Z"
+    },
+    {
+      "title": "Remove interface from firewalld zone in PostDown",
+      "url": "https://github.com/angristan/wireguard-install/pull/616",
+      "repo": "angristan/wireguard-install",
+      "merged_at": "2026-12-07T15:22:43Z"
+    },
+    {
+      "title": "Return a failure status when reproduction jobs fail",
+      "url": "https://github.com/bramcohen/layered-ring-hash-signatures/pull/1",
+      "repo": "bramcohen/layered-ring-hash-signatures",
+      "merged_at": "2026-12-07T21:03:40Z"
+    },
+    {
+      "title": "Update Problem 57 lower bound to 5",
+      "url": "https://github.com/edemaine/topp/pull/22",
+      "repo": "edemaine/topp",
+      "merged_at": "2026-12-07T22:10:04Z"
+    },
+    {
+      "title": "Keep searching WOTS+C zero-chain counts after a budget miss",
+      "url": "https://github.com/bramcohen/layered-ring-hash-signatures/pull/10",
+      "repo": "bramcohen/layered-ring-hash-signatures",
+      "merged_at": "2026-12-08T04:32:48Z"
+    },
+    {
+      "title": "fix(site): preserve queries and fragments in category links",
+      "url": "https://github.com/avelino/awesome-go/pull/6967",
+      "repo": "avelino/awesome-go",
+      "merged_at": "2026-12-08T11:17:46Z"
+    },
+    {
+      "title": "AVM: identify failing inner app creations by approval program hash",
+      "url": "https://github.com/algorand/go-algorand/pull/6845",
+      "repo": "algorand/go-algorand",
+      "merged_at": "2026-12-09T14:34:20Z"
+    },
+    {
+      "title": "Fix Strassen typo in FFT article",
+      "url": "https://github.com/cp-algorithms/cp-algorithms/pull/1775",
+      "repo": "cp-algorithms/cp-algorithms",
+      "merged_at": "2026-12-11T02:17:42Z"
+    },
+    {
+      "title": "cli: improve RPC parameter parsing",
+      "url": "https://github.com/zcash/zallet/pull/806",
+      "repo": "zcash/zallet",
+      "merged_at": "2026-12-11T20:44:06Z"
+    },
+    {
+      "title": "docs: align Storybook troubleshooting with source builds",
+      "url": "https://github.com/meta/astryx/pull/11293",
+      "repo": "meta/astryx",
+      "merged_at": "2026-12-12T00:29:56Z"
+    },
+    {
+      "title": "rough.py: keep curves drawn as many short segments from turning hairy",
+      "url": "https://github.com/mankidev/antialgorithm/pull/14",
+      "repo": "mankidev/antialgorithm",
+      "merged_at": "2026-12-13T08:26:44Z"
+    },
+    {
+      "title": "Fix `write --page-size tight` generating a 1x1px SVG",
+      "url": "https://github.com/abey79/vpype/pull/887",
+      "repo": "abey79/vpype",
+      "merged_at": "2026-12-13T12:06:33Z"
+    },
+    {
+      "title": "Preserve small float16 returns in Sharpe and Sortino ratios",
+      "url": "https://github.com/pmorissette/ffn/pull/503",
+      "repo": "pmorissette/ffn",
+      "merged_at": "2026-12-13T15:57:17Z"
+    },
+    {
+      "title": "fix(tokens): separate sessionless context samples by endpoint",
+      "url": "https://github.com/Asymptote-Labs/agent-beacon/pull/1802",
+      "repo": "Asymptote-Labs/agent-beacon",
+      "merged_at": "2026-12-13T16:13:33Z"
+    },
+    {
+      "title": "fix(engine): an attaching engine keeps a clip two states share as one object (#996)",
+      "url": "https://github.com/naomiaro/waveform-playlist/pull/1212",
+      "repo": "naomiaro/waveform-playlist",
+      "merged_at": "2026-12-14T01:19:57Z"
+    },
+    {
+      "title": "Keep blank Boolean cells empty in XLSX attachment text",
+      "url": "https://github.com/genspark-ai/genoffice/pull/3194",
+      "repo": "genspark-ai/genoffice",
+      "merged_at": "2026-12-14T03:58:52Z"
+    },
+    {
+      "title": "fix: docs manifest fails on Windows with backslash module paths",
+      "url": "https://github.com/shader-effects-inc/shaders/pull/33",
+      "repo": "shader-effects-inc/shaders",
+      "merged_at": "2026-12-14T17:37:02Z"
+    },
+    {
+      "title": "fix(exa): strip only the top-level stream key from search bodies",
+      "url": "https://github.com/monid-ai/monid/pull/214",
+      "repo": "monid-ai/monid",
+      "merged_at": "2026-12-15T09:11:02Z"
+    },
+    {
+      "title": "Keep PettingZoo action samples legal on each turn",
+      "url": "https://github.com/HKUDS/Game-Anything/pull/56",
+      "repo": "HKUDS/Game-Anything",
+      "merged_at": "2026-12-15T13:12:22Z"
+    },
+    {
+      "title": "perf(bigquery): decode Arrow decimals without formatting strings",
+      "url": "https://github.com/googleapis/google-cloud-go/pull/21155",
+      "repo": "googleapis/google-cloud-go",
+      "merged_at": "2026-12-17T20:53:59Z"
+    },
+    {
+      "title": "fix(engine): keep all source links when searching by a linked ID",
+      "url": "https://github.com/Sudhendra/pretrain-index/pull/1",
+      "repo": "Sudhendra/pretrain-index",
+      "merged_at": "2026-12-21T03:02:22Z"
+    },
+    {
+      "title": "docs: clarify container machine vs container semantics",
+      "url": "https://github.com/apple/container/pull/1715",
+      "repo": "apple/container",
+      "merged_at": "2026-12-21T05:17:03Z"
+    },
+    {
+      "title": "Implement driver.Valuer on HexColor values",
+      "url": "https://github.com/lucasb-eyer/go-colorful/pull/95",
+      "repo": "lucasb-eyer/go-colorful",
+      "merged_at": "2026-12-21T17:30:32Z"
+    },
+    {
+      "title": "fix(QuickBooks Node): Preserve filtered Return All results",
+      "url": "https://github.com/n8n-io/n8n/pull/40724",
+      "repo": "n8n-io/n8n",
+      "merged_at": "2026-12-21T18:46:34Z"
     }
   ]
 }
