@@ -1,0 +1,28 @@
+name: Redraw the cover
+
+on:
+  schedule:
+    - cron: '41 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - run: python3 profile/cover.py Bortlesboat "$RUNNER_TEMP/cover"
+      # One commit on its own branch, replaced each day, so main stays clean.
+      - working-directory: ${{ runner.temp }}/cover
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init -q -b cover
+          git add .
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Redraw the cover'
+          git push -qf "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY" cover
