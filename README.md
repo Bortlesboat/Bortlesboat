@@ -28,6 +28,10 @@ In my sample SaaS budget, revenue hit plan and marketing spend came in 40% below
 
 [ai-commitments](https://github.com/Bortlesboat/ai-commitments) lists what eight AI companies have promised to spend, from their latest SEC filings. Every number opens the filing at the sentence it came from.
 
+## Who runs public companies and sits on their boards?
+
+[ExecScout](https://execscout.org) tracks executives, boards, CEO pay, shareholder votes, committee chairs and board interlocks across all 500 S&P 500 companies and 143 full global dossiers, with every figure linked to its primary SEC filing. The CC BY 4.0 CSV/JSON datasets and free read-only MCP server (`https://execscout.org/mcp`) live in [execscout-data](https://github.com/Bortlesboat/execscout-data).
+
 ## How will retailers finish the year?
 
 I forecast full-year revenue for 128 retailers and restaurants before any of their fiscal years ended. I’ll grade every one when the annual reports come out in early 2027.
